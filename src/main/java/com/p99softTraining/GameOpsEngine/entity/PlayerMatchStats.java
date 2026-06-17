@@ -33,4 +33,10 @@ public class PlayerMatchStats {
     private Integer matchDuration;
 
     private Boolean suspiciousFlag;
+
+    private Double suspicionScore;
+
+    private Integer warningCount;
+
+    private Boolean confirmedSuspicious;
 }

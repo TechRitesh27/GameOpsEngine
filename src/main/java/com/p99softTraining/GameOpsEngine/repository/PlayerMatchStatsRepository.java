@@ -11,4 +11,13 @@ public interface PlayerMatchStatsRepository
     List<PlayerMatchStats> findBySuspiciousFlagFalse();
 
     List<PlayerMatchStats> findBySuspiciousFlagTrue();
+
+    List<PlayerMatchStats> findByPlayerId(String playerId);
+
+    List<PlayerMatchStats> findTop10ByPlayerIdOrderByIdDesc(
+            String playerId
+    );
+
+    List<PlayerMatchStats> findTop100ByOrderByIdDesc();
+    List<PlayerMatchStats> findByRegion(String region);
 }
